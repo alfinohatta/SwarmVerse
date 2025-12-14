@@ -9,11 +9,11 @@ export default function HomeSection() {
         <div className="grid lg:grid-cols-1 gap-12 items-center">
           <div className="text-center">
             <h1 className="text-4xl font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline">
-              Enter the Digital Twin Economy.
-              <span className="block text-primary">Hyper-Realistic. Verifiable. Liquid.</span>
+              Enter the Hyper-Realistic Economy.
+              <span className="block text-primary">Physically-Rendered. Verifiable. Liquid.</span>
             </h1>
             <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
-              SwarmVerse constructs the high-fidelity 3D layer for global finance. We transform real-world assets into dimensionally-accurate, interactive digital twins on-chain, creating a new, immersive market reality.
+              SwarmVerse constructs the high-fidelity 3D layer for global finance. We transform real-world assets into dimensionally-accurate, interactive digital twins with physically-based rendering, creating a new, immersive market reality.
             </p>
             <div className="mt-8 flex justify-center gap-4">
               <Button size="lg" asChild>

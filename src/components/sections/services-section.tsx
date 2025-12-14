@@ -4,23 +4,23 @@ import { Layers, ArrowRightLeft, Users, CandlestickChart } from 'lucide-react';
 const services = [
   {
     icon: <Layers className="w-8 h-8 text-primary" />,
-    title: "3D Asset Forging",
-    description: "A high-fidelity pipeline to model, render, and mint hyper-realistic digital twin securities from any real-world asset class.",
+    title: "Hyper-Realistic Asset Forging",
+    description: "A high-fidelity pipeline to model, render, and mint digital twin securities with physically-based materials and lighting.",
   },
   {
     icon: <ArrowRightLeft className="w-8 h-8 text-primary" />,
     title: "Immersive Exchange Floor",
-    description: "A spatially-aware, on-chain order book that provides a tangible sense of market depth and institutional-grade liquidity.",
+    description: "A spatially-aware, on-chain order book that provides a tangible sense of market depth and institutional-grade liquidity in 3D space.",
   },
   {
     icon: <Users className="w-8 h-8 text-primary" />,
     title: "Volumetric Yield Vaults",
-    description: "Contribute liquidity to 3D, strategy-driven capital pools and earn yield in a visually intuitive and secure environment.",
+    description: "Contribute liquidity to 3D, strategy-driven capital pools and earn yield in a visually intuitive and secure volumetric environment.",
   },
   {
     icon: <CandlestickChart className="w-8 h-8 text-primary" />,
     title: "Holographic Market Data",
-    description: "Access volumetric, real-time market data streams through our high-performance API for truly dimensional analysis.",
+    description: "Access volumetric, real-time market data streams through our high-performance API for truly dimensional, holographic analysis.",
   }
 ];
 

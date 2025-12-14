@@ -5,28 +5,28 @@ import { Check } from "lucide-react";
 const pricingTiers = [
   {
     name: "Explorer",
-    price: "0.25%",
+    price: "0.15%",
     pricePeriod: "/ transaction",
-    description: "For individuals entering the 3D asset economy and building a portfolio of digital twins.",
+    description: "For individuals entering the 3D asset economy and building a portfolio of high-fidelity digital twins.",
     features: [
       "Access to all public 3D asset markets",
       "Self-custody wallet for digital objects",
       "Advanced 3D portfolio visualizer",
-      "Community forum & knowledge base"
+      "Community support forum"
     ],
     cta: "Start Exploring",
     isFeatured: false,
   },
   {
     name: "Architect",
-    price: "$99",
+    price: "$249",
     pricePeriod: "/month",
-    description: "For professional traders and funds requiring institutional-grade rendering and API tools.",
+    description: "For professional traders and funds requiring institutional-grade rendering and API access.",
     features: [
       "All Explorer features",
       "Access to primary issuance rendering pipeline",
-      "Full API access for programmatic interaction",
-      "Dedicated build-support manager",
+      "Full API access for programmatic trading",
+      "Dedicated build-support engineer",
       "24/7 priority technical support",
     ],
     cta: "Become an Architect",
@@ -35,15 +35,16 @@ const pricingTiers = [
   {
     name: "World Builder",
     price: "Bespoke",
+    pricePeriod: "",
     description: "For asset owners and institutions seeking to construct and distribute entire 3D asset ecosystems.",
     features: [
       "All Architect features",
-      "Custom 3D asset rendering engine",
+      "Custom physically-based rendering engine",
       "White-glove legal & physics structuring",
       "Global distribution network access",
       "Dedicated world-building & support teams",
     ],
-    cta: "Contact Us",
+    cta: "Contact Sales",
     isFeatured: false,
   },
 ];
@@ -54,7 +55,7 @@ export default function PricingSection() {
       <div className="section-container">
         <h2 className="section-title">Pricing for a New Reality</h2>
         <p className="section-subtitle">
-          Our model is designed for clarity and depth. We provide transparent pricing structures that scale with your immersion, from individual collectors to the architects of new digital economies.
+          Our model is designed for clarity and depth. We provide transparent pricing structures that scale with your immersion, from individual collectors to the architects of new physically-based digital economies.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3 items-start">
           {pricingTiers.map((tier) => (

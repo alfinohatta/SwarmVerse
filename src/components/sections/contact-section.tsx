@@ -12,9 +12,9 @@ export default function ContactSection() {
         <div className="max-w-2xl mx-auto">
           <Card className="transition-all duration-300 hover:shadow-2xl">
             <CardHeader className="text-center">
-              <CardTitle className="section-title !text-3xl">Enter the Dialogue</CardTitle>
+              <CardTitle className="section-title !text-3xl">Initiate a Dialogue</CardTitle>
               <CardDescription className="section-subtitle !text-base !mt-2">
-                Our team is ready to connect. Whether you are an institution looking to render assets in 3D or a journalist covering the spatial web, please direct your inquiry below.
+                Our team is ready to connect. Whether you're an institution looking to forge hyper-realistic digital assets or a journalist covering the spatial web, please direct your inquiry below.
               </CardDescription>
             </CardHeader>
             <CardContent>
@@ -22,11 +22,11 @@ export default function ContactSection() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <Label htmlFor="name">Full Name</Label>
-                    <Input id="name" placeholder="e.g. Neal Stephenson" />
+                    <Input id="name" placeholder="e.g. Ada Lovelace" />
                   </div>
                   <div className="space-y-2">
                     <Label htmlFor="email">Work Email</Label>
-                    <Input id="email" type="email" placeholder="e.g. neal@metaverse.io" />
+                    <Input id="email" type="email" placeholder="e.g. ada@analytical.engine" />
                   </div>
                 </div>
                 <div className="space-y-2">
@@ -37,7 +37,7 @@ export default function ContactSection() {
                         </SelectTrigger>
                         <SelectContent>
                             <SelectItem value="institutional-services">Institutional Onboarding</SelectItem>
-                            <SelectItem value="asset-issuance">3D Asset Rendering & Issuance</SelectItem>
+                            <SelectItem value="asset-issuance">Hyper-Realistic Asset Forging</SelectItem>
                             <SelectItem value="platform-partnerships">Ecosystem & Protocol Partnerships</SelectItem>
                             <SelectItem value="press-media">Press & Media Inquiries</SelectItem>
                             <SelectItem value="general-question">Other</SelectItem>
@@ -46,7 +46,7 @@ export default function ContactSection() {
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="message">Your Message</Label>
-                  <Textarea id="message" placeholder="Please provide specific details..." rows={5} />
+                  <Textarea id="message" placeholder="Provide details about your project or question..." rows={5} />
                 </div>
                 <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Submit Inquiry</Button>
               </form>

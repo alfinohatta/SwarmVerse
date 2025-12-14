@@ -4,24 +4,24 @@ import { MapPin, ArrowRight } from "lucide-react";
 
 const jobOpenings = [
   {
-    title: "Real-Time 3D Engine Engineer (Rust)",
+    title: "Real-Time Rendering Engineer (Rust/WebGPU)",
     location: "Global Remote",
-    description: "Build the core rendering and physics engine for our financial metaverse. Expertise in real-time graphics (Vulkan/WebGPU) and distributed systems is a must.",
+    description: "Build the core rendering and physics engine for our financial metaverse. Master real-time ray tracing, global illumination, and procedural texture generation for our assets.",
   },
   {
-    title: "Digital Twin Security Architect",
+    title: "Smart Contract Security Architect (Solidity/Formal Verification)",
     location: "Global Remote",
-    description: "Conduct rigorous security analysis and formal verification of our 3D asset smart contracts and their physical-to-digital links. You will secure billions in virtual value.",
+    description: "Conduct rigorous security analysis and formal verification of our 3D asset smart contracts. You will secure billions in virtual value tied to real-world physics.",
   },
   {
-    title: "Spatial Economist (DeFi)",
+    title: "Spatial Economist & Market Designer",
     location: "New York / London / Remote",
-    description: "Model and design economic systems for 3D environments. Develop novel strategies for liquidity and value accrual in a spatial context. Strong quantitative skills required.",
+    description: "Design economic models for 3D environments. Develop novel DeFi strategies for liquidity, price discovery, and value accrual in a physically simulated market.",
   },
   {
-    title: "Head of Metaverse Compliance",
+    title: "Head of Digital Twin Compliance",
     location: "Washington D.C. / Global Remote",
-    description: "Lead our regulatory strategy for a 3D-native financial world. You will set legal precedents for the intersection of real-world law and virtual economies.",
+    description: "Lead our regulatory strategy for a 3D-native financial world. You will set legal precedents for the intersection of real-world law and hyper-realistic virtual economies.",
   },
 ];
 
@@ -29,9 +29,9 @@ export default function CareersSection() {
   return (
     <section id="careers" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Build the Fabric of a 3D Economy</h2>
+        <h2 className="section-title">Build the Fabric of a Hyper-Realistic Economy</h2>
         <p className="section-subtitle">
-          We are a globally distributed team of engineers, artists, and economists building the infrastructure for a new, immersive financial reality. If you are driven to solve multi-dimensional problems, join us.
+          We are a globally distributed team of engineers, artists, and economists building the infrastructure for a new, immersive financial reality. If you are driven to solve multi-dimensional problems at the frontier of technology and finance, join us.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           {jobOpenings.map((job) => (
@@ -47,8 +47,8 @@ export default function CareersSection() {
                 <p className="text-muted-foreground">{job.description}</p>
               </CardContent>
               <CardFooter>
-                <Button variant="outline">
-                  View Position Details <ArrowRight className="ml-2 h-4 w-4" />
+                <Button>
+                  Apply Now <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </CardFooter>
             </Card>
