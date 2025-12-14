@@ -12,43 +12,43 @@ export default function ContactSection() {
         <div className="max-w-2xl mx-auto">
           <Card>
             <CardHeader className="text-center">
-              <CardTitle className="section-title !text-3xl">Connect With Our Team</CardTitle>
+              <CardTitle className="section-title !text-3xl">Engage With Us</CardTitle>
               <CardDescription className="section-subtitle !text-base !mt-2">
-                Whether you're exploring institutional services, asset issuance, or have a press inquiry, we're ready to provide the information you need.
+                Our teams are ready to assist. Whether you are an institution exploring asset tokenization or a journalist covering the future of finance, please direct your inquiry below.
               </CardDescription>
             </CardHeader>
             <CardContent>
               <form className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-2">
-                    <Label htmlFor="name">Your Full Name</Label>
-                    <Input id="name" placeholder="e.g. Jane Doe" />
+                    <Label htmlFor="name">Full Name</Label>
+                    <Input id="name" placeholder="e.g. Satoshi Nakamoto" />
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="email">Official Email Address</Label>
-                    <Input id="email" type="email" placeholder="e.g. jane@company.com" />
+                    <Label htmlFor="email">Work Email</Label>
+                    <Input id="email" type="email" placeholder="e.g. satoshi@gmx.com" />
                   </div>
                 </div>
                 <div className="space-y-2">
-                    <Label htmlFor="inquiry-type">Nature of Inquiry</Label>
+                    <Label htmlFor="inquiry-type">Inquiry Topic</Label>
                      <Select>
                         <SelectTrigger id="inquiry-type">
-                            <SelectValue placeholder="Select a relevant topic..." />
+                            <SelectValue placeholder="Select the most relevant topic..." />
                         </SelectTrigger>
                         <SelectContent>
-                            <SelectItem value="institutional-services">Institutional & Fund Services</SelectItem>
-                            <SelectItem value="asset-issuance">Asset Tokenization Services</SelectItem>
-                            <SelectItem value="platform-partnerships">Platform & Ecosystem Partnerships</SelectItem>
-                            <SelectItem value="press-media">Press & Media Relations</SelectItem>
-                            <SelectItem value="general-question">General Question</SelectItem>
+                            <SelectItem value="institutional-services">Institutional Onboarding</SelectItem>
+                            <SelectItem value="asset-issuance">Asset Issuance & Tokenization</SelectItem>
+                            <SelectItem value="platform-partnerships">Ecosystem & Protocol Partnerships</SelectItem>
+                            <SelectItem value="press-media">Press & Media Inquiries</SelectItem>
+                            <SelectItem value="general-question">Other</SelectItem>
                         </SelectContent>
                     </Select>
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="message">Detailed Message</Label>
-                  <Textarea id="message" placeholder="Provide a detailed description of your inquiry..." rows={5} />
+                  <Label htmlFor="message">Your Message</Label>
+                  <Textarea id="message" placeholder="Please provide specific details regarding your inquiry..." rows={5} />
                 </div>
-                <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Submit Inquiry</Button>
+                <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Submit Securely</Button>
               </form>
             </CardContent>
           </Card>

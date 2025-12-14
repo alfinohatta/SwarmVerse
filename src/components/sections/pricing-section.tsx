@@ -4,45 +4,46 @@ import { Check } from "lucide-react";
 
 const pricingTiers = [
   {
-    name: "Individual",
-    price: "Free",
-    description: "For individual investors looking to build a diversified portfolio of on-chain assets.",
+    name: "Retail Investor",
+    price: "0.25%",
+    pricePeriod: "/ transaction",
+    description: "For individuals building a modern portfolio of digital assets with unparalleled access.",
     features: [
-      "Access to all public asset marketplaces",
-      "Advanced portfolio analytics",
-      "Decentralized, peer-to-peer trading",
-      "Community and knowledge base support"
+      "Access to all public asset markets",
+      "Self-custody wallet integration",
+      "Advanced portfolio tracking & analytics",
+      "Community forum & knowledge base"
     ],
-    cta: "Start Investing",
+    cta: "Start Investing Now",
     isFeatured: false,
   },
   {
-    name: "Professional",
-    price: "$499",
+    name: "Qualified Investor",
+    price: "$99",
     pricePeriod: "/month",
-    description: "For active traders and funds requiring institutional-grade tools and access.",
+    description: "For sophisticated traders and family offices requiring institutional-grade tools.",
     features: [
-      "All Individual features",
-      "Access to exclusive primary offerings",
-      "Advanced API for automated trading",
+      "All Retail Investor features",
+      "Access to primary issuance offerings",
+      "Full API access for programmatic trading",
       "Dedicated relationship manager",
-      "Priority 24/7 technical support",
+      "24/7 priority technical support",
     ],
-    cta: "Upgrade to Professional",
+    cta: "Begin Application",
     isFeatured: true,
   },
   {
-    name: "Enterprise",
-    price: "Custom",
-    description: "Bespoke solutions for asset issuers, financial institutions, and exchanges.",
+    name: "Issuance Partner",
+    price: "Bespoke",
+    description: "For asset owners, funds, and institutions seeking to tokenize and distribute assets.",
     features: [
-      "All Professional features",
-      "End-to-end asset tokenization engine",
-      "White-label platform solutions",
-      "Custom legal & compliance frameworks",
+      "All Qualified Investor features",
+      "Custom asset tokenization engine",
+      "White-glove legal & structuring support",
+      "Global distribution network access",
       "Dedicated engineering & support teams",
     ],
-    cta: "Contact Enterprise Sales",
+    cta: "Contact Partnership Team",
     isFeatured: false,
   },
 ];
@@ -51,9 +52,9 @@ export default function PricingSection() {
   return (
     <section id="pricing" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Pricing for Every Class of Investor</h2>
+        <h2 className="section-title">Transparent Pricing for a New Financial Era</h2>
         <p className="section-subtitle">
-          From individual investors to global financial institutions, we offer a plan that provides the tools you need to succeed in the on-chain economy. Our pricing is transparent and built for scale.
+          Our model is built on transparency and alignment. We provide clear, straightforward pricing structures that scale with your needs, from individual investors to the largest global institutions.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3 items-start">
           {pricingTiers.map((tier) => (

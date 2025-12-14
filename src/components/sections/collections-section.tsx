@@ -4,28 +4,28 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 const assetCollections = [
   {
     icon: <Building className="w-10 h-10 text-primary" />,
-    name: "Global Equities",
-    description: "Gain fractional ownership in the world's leading publicly traded companies across all major indices and sectors."
+    name: "Tokenized Private Equity",
+    description: "Access fractional shares in high-growth, late-stage venture-backed companies before they go public."
   },
   {
     icon: <FileText className="w-10 h-10 text-primary" />,
-    name: "Fixed Income Instruments",
-    description: "Access a diverse range of government and high-grade corporate bonds for stable, predictable returns."
+    name: "Secured Corporate Debt",
+    description: "Invest in a diversified portfolio of tokenized corporate bonds and private credit instruments, generating predictable yield."
   },
   {
     icon: <LandPlot className="w-10 h-10 text-primary" />,
-    name: "Commercial Real Estate",
-    description: "Invest in shares of premier, income-generating commercial properties in prime global locations."
+    name: "Trophy Real Estate",
+    description: "Own a piece of iconic, income-producing commercial and residential properties in the world's most desirable cities."
   },
   {
     icon: <Gem className="w-10 h-10 text-primary" />,
-    name: "Precious Metals & Commodities",
-    description: "Hedge against inflation and market volatility with digital ownership of gold, silver, and other essential resources."
+    name: "Strategic & Rare Commodities",
+    description: "Digitally own and trade a variety of physically-backed industrial metals, energy resources, and agricultural products."
   },
   {
     icon: <Brush className="w-10 h-10 text-primary" />,
-    name: "Blue-Chip & Contemporary Art",
-    description: "Diversify into the art market through fractionalized ownership of authenticated, investment-grade masterpieces."
+    name: "Fine Art & Collectibles",
+    description: "Diversify your portfolio with fractional ownership of authenticated, investment-grade cultural assets."
   }
 ];
 
@@ -33,9 +33,9 @@ export default function CollectionsSection() {
   return (
     <section id="collections" className="bg-secondary">
       <div className="section-container">
-        <h2 className="section-title">An Unparalleled Spectrum of Tokenized Assets</h2>
+        <h2 className="section-title">The Next Generation of Alternative Investments</h2>
         <p className="section-subtitle">
-          SwarmVerse provides access to a curated and expanding universe of institutional-grade asset classes. Construct a truly diversified global portfolio that matches your unique investment philosophy.
+          SwarmVerse opens the door to previously inaccessible alternative asset classes. We meticulously source and structure high-quality investment opportunities, making them liquid, divisible, and globally tradable.
         </p>
         <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {assetCollections.map((collection) => (

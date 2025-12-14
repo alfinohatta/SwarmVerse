@@ -4,24 +4,24 @@ import { MapPin, ArrowRight } from "lucide-react";
 
 const jobOpenings = [
   {
-    title: "Lead Protocol Developer (Go/Rust)",
+    title: "Distributed Systems Engineer (Rust)",
     location: "Global Remote",
-    description: "Architect the next iteration of our core protocol. Requires deep expertise in consensus algorithms, p2p networking, and advanced cryptography.",
+    description: "Design and implement the next-generation consensus mechanisms and P2P networking layers for our core protocol. Deep expertise in distributed systems is a must.",
   },
   {
-    title: "Senior Financial Engineer",
-    location: "New York, NY / Remote",
-    description: "Innovate and structure novel tokenized financial products. A strong background in derivatives, fixed income, and quantitative modeling is critical.",
-  },
-  {
-    title: "Director of Product Design",
+    title: "Smart Contract Security Auditor",
     location: "Global Remote",
-    description: "Own the end-to-end user experience across our entire product ecosystem. You will build and mentor a team to create world-class, intuitive interfaces.",
+    description: "Conduct rigorous security audits and formal verification of our Solidity smart contracts. You will be the last line of defense for billions in on-chain value.",
   },
   {
-    title: "International Regulatory Counsel",
-    location: "London / Singapore",
-    description: "Spearhead our legal and regulatory strategy across key global markets. You will be the expert on digital asset law and financial regulations.",
+    title: "Quantitative Researcher, DeFi",
+    location: "New York / London / Remote",
+    description: "Develop and backtest novel yield strategies and automated market-making algorithms. A strong background in mathematics and financial modeling is essential.",
+  },
+  {
+    title: "Head of Digital Asset Compliance",
+    location: "Washington D.C. / Global Remote",
+    description: "Lead our global regulatory strategy and engagement with financial authorities. You will shape the legal precedents for the entire digital asset industry.",
   },
 ];
 
@@ -29,9 +29,9 @@ export default function CareersSection() {
   return (
     <section id="careers" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Build the Future of Finance With Us</h2>
+        <h2 className="section-title">Join a Team Redefining an Industry</h2>
         <p className="section-subtitle">
-          We are a distributed team of innovators, engineers, and strategists united by a mission to redefine financial markets. If you are driven by complex challenges and have a passion for decentralized technology, we want to hear from you.
+          We are a globally distributed team of experts dedicated to building the infrastructure for a new financial paradigm. If you are driven by solving intractable problems and thrive in a high-performance environment, we invite you to apply.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           {jobOpenings.map((job) => (
@@ -48,14 +48,14 @@ export default function CareersSection() {
               </CardContent>
               <CardFooter>
                 <Button variant="outline">
-                  View Application <ArrowRight className="ml-2 h-4 w-4" />
+                  Review Position <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </CardFooter>
             </Card>
           ))}
         </div>
         <div className="mt-12 text-center">
-            <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">Explore All Opportunities</Button>
+            <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">View All Open Roles</Button>
         </div>
       </div>
     </section>

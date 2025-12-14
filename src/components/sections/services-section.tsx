@@ -4,23 +4,23 @@ import { Layers, ArrowRightLeft, Users, CandlestickChart } from 'lucide-react';
 const services = [
   {
     icon: <Layers className="w-8 h-8 text-primary" />,
-    title: "Asset Tokenization Suite",
-    description: "Our end-to-end service for converting illiquid assets into compliant, tradable digital securities on a high-performance blockchain.",
+    title: "Digital Asset Issuance",
+    description: "A comprehensive, regulation-aware engine to model, create, and deploy tokenized securities representing any real-world asset class.",
   },
   {
     icon: <ArrowRightLeft className="w-8 h-8 text-primary" />,
-    title: "Global Order Book Exchange",
-    description: "Trade tokenized assets 24/7 on our decentralized exchange, featuring a transparent on-chain order book for fair price discovery.",
+    title: "Decentralized Trading Venue",
+    description: "An on-chain, high-throughput order book exchange designed for institutional-grade liquidity and transparent price discovery.",
   },
   {
     icon: <Users className="w-8 h-8 text-primary" />,
-    title: "Yield-Generating Liquidity Pools",
-    description: "Provide liquidity to asset pools and earn a share of trading fees. A secure, passive income stream powered by smart contracts.",
+    title: "Programmable Yield Vaults",
+    description: "Supply capital to automated, smart contract-driven liquidity strategies and earn yield from protocol fees in a secure environment.",
   },
   {
     icon: <CandlestickChart className="w-8 h-8 text-primary" />,
-    title: "Institutional-Grade Analytics",
-    description: "Leverage our powerful suite of data tools for portfolio management, risk assessment, and real-time market intelligence.",
+    title: "Real-Time Market Data",
+    description: "Access granular, real-time and historical on-chain market data through our high-performance API for analytics and risk management.",
   }
 ];
 
@@ -28,9 +28,9 @@ export default function ServicesSection() {
   return (
     <section id="services" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">An Integrated Ecosystem for On-Chain Finance</h2>
+        <h2 className="section-title">A Vertically Integrated Platform for Digital Assets</h2>
         <p className="section-subtitle">
-          SwarmVerse delivers a complete set of institutional-grade tools and services, empowering individuals and organizations to confidently participate in the digital asset economy.
+          SwarmVerse provides the complete stack for the tokenized asset lifecycle. From issuance and primary market distribution to secondary market trading and sophisticated yield generation, our ecosystem is built for performance and scale.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {services.map((service) => (
