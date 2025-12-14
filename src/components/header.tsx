@@ -13,11 +13,7 @@ const navItems = [
   { href: '#about', label: 'About' },
   { href: '#services', label: 'Services' },
   { href: '#collections', label: 'Collections' },
-  { href: '#ai-advisor', label: 'AI Advisor' },
   { href: '#pricing', label: 'Pricing' },
-  { href: '#testimonials', label: 'Testimonials' },
-  { href: '#partners', label: 'Partners' },
-  { href: '#events', label: 'Events' },
   { href: '#faq', label: 'FAQ' },
   { href: '#careers', label: 'Careers' },
   { href: '#contact', label: 'Contact' },
@@ -49,7 +45,7 @@ export default function Header() {
         </Link>
 
         <nav className="hidden md:flex items-center gap-1">
-          {navItems.slice(0, 6).map(item => (
+          {navItems.slice(0, 5).map(item => (
             <Button key={item.label} variant="ghost" asChild>
               <Link href={item.href}>{item.label}</Link>
             </Button>

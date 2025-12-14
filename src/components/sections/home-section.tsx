@@ -1,10 +1,7 @@
-import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { ArrowRight } from 'lucide-react';
 
 export default function HomeSection() {
-  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-character');
 
   return (
     <section id="home" className="relative overflow-hidden bg-gradient-to-b from-primary/10 to-background pt-20 pb-10 sm:pt-32 sm:pb-20">
@@ -25,24 +22,11 @@ export default function HomeSection() {
                 </a>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href="#ai-advisor">AI Advisor</a>
+                <a href="#contact">Contact Us</a>
               </Button>
             </div>
           </div>
           <div className="relative flex items-center justify-center">
-            {heroImage && (
-              <div className="animate-float">
-                <Image
-                  src={heroImage.imageUrl}
-                  alt={heroImage.description}
-                  width={600}
-                  height={600}
-                  priority
-                  data-ai-hint={heroImage.imageHint}
-                  className="rounded-full object-cover shadow-2xl shadow-primary/20"
-                />
-              </div>
-            )}
              <div className="absolute inset-0 bg-primary/20 rounded-full blur-3xl -z-10"></div>
           </div>
         </div>
