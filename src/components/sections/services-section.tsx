@@ -36,8 +36,10 @@ export default function ServicesSection() {
           {services.map((service) => (
             <Card key={service.title} className="transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
               <CardHeader>
-                {service.icon}
-                <CardTitle className="pt-4 font-headline">{service.title}</CardTitle>
+                <div className="mb-4">
+                  {service.icon}
+                </div>
+                <CardTitle className="pt-0 font-headline">{service.title}</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>{service.description}</CardDescription>

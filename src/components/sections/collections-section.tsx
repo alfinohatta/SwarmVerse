@@ -40,13 +40,13 @@ export default function CollectionsSection() {
         <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {assetCollections.map((collection) => (
             <Card key={collection.name} className="text-center transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:shadow-primary/20">
-              <CardHeader>
-                <div className="mx-auto flex items-center justify-center">
+              <CardHeader className="p-6">
+                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-4">
                   {collection.icon}
                 </div>
                 <CardTitle className="mt-4 font-headline text-lg">{collection.name}</CardTitle>
               </CardHeader>
-              <CardContent>
+              <CardContent className="p-6 pt-0">
                 <p className="text-sm text-muted-foreground">{collection.description}</p>
               </CardContent>
             </Card>

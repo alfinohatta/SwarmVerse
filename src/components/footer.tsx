@@ -22,10 +22,10 @@ export default function Footer() {
   ];
 
   const socialLinks = [
-    { icon: <Facebook className="h-5 w-5" />, href: '#' },
-    { icon: <Twitter className="h-5 w-5" />, href: '#' },
-    { icon: <Linkedin className="h-5 w-5" />, href: '#' },
-    { icon: <Instagram className="h-5 w-5" />, href: '#' },
+    { icon: <Facebook className="h-5 w-5" />, href: '#', name: 'Facebook' },
+    { icon: <Twitter className="h-5 w-5" />, href: '#', name: 'Twitter' },
+    { icon: <Linkedin className="h-5 w-5" />, href: '#', name: 'LinkedIn' },
+    { icon: <Instagram className="h-5 w-5" />, href: '#', name: 'Instagram' },
   ];
 
   return (
@@ -71,9 +71,9 @@ export default function Footer() {
           <div className="md:col-span-4 lg:col-span-1">
             <h3 className="font-headline font-semibold mb-4">Connect With Us</h3>
             <div className="flex space-x-4">
-              {socialLinks.map((social, index) => (
-                <Button key={index} variant="outline" size="icon" asChild>
-                  <a href={social.href} aria-label={`Follow us on ${social.href}`}>
+              {socialLinks.map((social) => (
+                <Button key={social.name} variant="outline" size="icon" asChild>
+                  <a href={social.href} aria-label={`Follow us on ${social.name}`}>
                     {social.icon}
                   </a>
                 </Button>

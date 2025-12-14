@@ -11,13 +11,13 @@ export default function ContactSection() {
       <div className="section-container">
         <div className="max-w-2xl mx-auto">
           <Card className="transition-all duration-300 hover:shadow-2xl">
-            <CardHeader className="text-center">
+            <CardHeader className="text-center p-6">
               <CardTitle className="section-title !text-3xl">Initiate a Dialogue</CardTitle>
               <CardDescription className="section-subtitle !text-base !mt-2">
                 Our team is ready to connect. Whether you're an institution looking to forge hyper-realistic digital assets or a journalist covering the spatial web, please direct your inquiry below.
               </CardDescription>
             </CardHeader>
-            <CardContent>
+            <CardContent className="p-6 pt-0">
               <form className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-2">

@@ -59,16 +59,16 @@ export default function PricingSection() {
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3 items-start">
           {pricingTiers.map((tier) => (
-            <Card key={tier.name} className={tier.isFeatured ? "border-primary shadow-2xl shadow-primary/20 transition-all duration-300 hover:-translate-y-2" : "transition-all duration-300 hover:shadow-xl hover:-translate-y-2"}>
-              <CardHeader className="text-center">
-                <CardTitle className="font-headline">{tier.name}</CardTitle>
+            <Card key={tier.name} className={tier.isFeatured ? "border-primary shadow-2xl shadow-primary/20 transition-all duration-300 hover:-translate-y-2" : "transition-all duration-300 hover:shadow-xl hover:-translate-y-2 flex flex-col"}>
+              <CardHeader className="text-center p-6">
+                <CardTitle className="font-headline text-2xl">{tier.name}</CardTitle>
                 <div className="mt-4">
                   <span className="text-4xl font-bold">{tier.price}</span>
                   {tier.pricePeriod && <span className="text-muted-foreground">{tier.pricePeriod}</span>}
                 </div>
                 <CardDescription className="pt-2">{tier.description}</CardDescription>
               </CardHeader>
-              <CardContent>
+              <CardContent className="flex-1 p-6 pt-0">
                 <ul className="space-y-3">
                   {tier.features.map((feature) => (
                     <li key={feature} className="flex items-center gap-2">
@@ -78,7 +78,7 @@ export default function PricingSection() {
                   ))}
                 </ul>
               </CardContent>
-              <CardFooter>
+              <CardFooter className="p-6 pt-0">
                 <Button className={tier.isFeatured ? "w-full" : "w-full bg-accent text-accent-foreground hover:bg-accent/90"}>
                   {tier.cta}
                 </Button>
