@@ -7,34 +7,38 @@ import {
 
 const faqs = [
   {
-    question: "What is SwarmVerse?",
-    answer: "SwarmVerse is a platform built on the Swarm compliant blockchain that allows users to tokenize, trade, and invest in real-world assets like equities, bonds, and real estate within a unified DeFi environment.",
+    question: "What is SwarmVerse and what makes it different?",
+    answer: "SwarmVerse is a platform that tokenizes real-world assets, making them tradable on a blockchain. Our key differentiator is our use of the Swarm compliant blockchain, which bakes in regulatory adherence like KYC/AML, allowing us to legally and safely handle tokenized securities.",
   },
   {
-    question: "How are the assets secured?",
-    answer: "Assets on SwarmVerse are secured through institutional-grade custody solutions and the inherent security of the blockchain. All tokenized assets are backed 1:1 by their real-world counterparts held in regulated custody.",
+    question: "How do I know the tokenized assets are real?",
+    answer: "Every tokenized asset on SwarmVerse is backed 1:1 by its real-world counterpart. These assets are held in secure, audited, and regulated third-party custody. We provide on-chain proof-of-reserves for full transparency.",
   },
   {
-    question: "What does 'compliant blockchain' mean?",
-    answer: "A compliant blockchain like Swarm incorporates regulatory requirements, such as KYC (Know Your Customer) and AML (Anti-Money Laundering) checks, directly into its framework. This allows for the trading of regulated financial securities on-chain while adhering to legal standards.",
+    question: "Is this platform only for crypto experts?",
+    answer: "Not at all. While we leverage sophisticated blockchain technology, our user interface is designed to be intuitive for both traditional investors and crypto natives. Our goal is to make on-chain finance accessible to everyone.",
   },
   {
-    question: "Can anyone invest on SwarmVerse?",
-    answer: "SwarmVerse is designed for both retail and institutional participants. However, due to its compliant nature, users must complete an identity verification process before they can invest in tokenized securities.",
+    question: "What kind of fees can I expect?",
+    answer: "We believe in transparent and fair pricing. Our fee structure typically includes a small fee for the tokenization process, standard trading fees on our decentralized exchange, and network gas fees for transactions. A detailed fee schedule is always available in our public documentation.",
   },
   {
-    question: "What are the fees for using the platform?",
-    answer: "We strive for transparency in our fee structure. Fees typically include a small percentage for tokenization, trading fees on our decentralized exchange, and standard blockchain gas fees. A detailed fee schedule is available in our documentation.",
+    question: "Which jurisdictions do you operate in?",
+    answer: "Our compliance-first approach allows us to operate in a growing number of jurisdictions. Specific asset availability may vary by location based on local regulations. Please check our platform for details relevant to your region.",
   },
+  {
+    question: "How does SwarmVerse handle asset liquidity?",
+    answer: "Liquidity is facilitated through our decentralized exchange and multi-asset liquidity pools. Users are incentivized to contribute assets to these pools, which deepens liquidity and allows for efficient price discovery and low-slippage trades.",
+  }
 ];
 
 export default function FaqSection() {
   return (
     <section id="faq" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Frequently Asked Questions</h2>
+        <h2 className="section-title">Your Questions, Answered</h2>
         <p className="section-subtitle">
-          Have a question? We've got answers. If you can't find what you're looking for, feel free to contact us directly.
+          Navigating the world of on-chain assets can bring up questions. We've compiled answers to some of the most common inquiries. If you don't see your question here, please reach out.
         </p>
         <div className="mt-12 max-w-3xl mx-auto">
           <Accordion type="single" collapsible className="w-full">

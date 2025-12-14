@@ -1,31 +1,31 @@
-import { Building, LandPlot, Gem, Bitcoin, FileText } from 'lucide-react';
+import { Building, LandPlot, Gem, Bitcoin, FileText, Brush } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const assetCollections = [
   {
     icon: <Building className="w-10 h-10 text-primary" />,
-    name: "Tokenized Equities",
-    description: "Invest in fractional ownership of leading global companies. Gain exposure to the stock market with the flexibility of DeFi."
+    name: "Tokenized Blue-Chip Equities",
+    description: "Invest in fractional shares of the world's leading companies. Build a global equity portfolio with ease and efficiency."
   },
   {
     icon: <FileText className="w-10 h-10 text-primary" />,
-    name: "Corporate & Gov Bonds",
-    description: "Access fixed-income investments by purchasing tokenized corporate and government bonds from around the world."
+    name: "Government & Corporate Bonds",
+    description: "Access stable, fixed-income returns by investing in a curated selection of tokenized government and corporate debt instruments."
   },
   {
     icon: <LandPlot className="w-10 h-10 text-primary" />,
-    name: "Real Estate",
-    description: "Diversify your portfolio with fractional ownership in commercial and residential properties, without the high barrier to entry."
+    name: "Prime Commercial Real Estate",
+    description: "Own a piece of iconic properties. Gain exposure to the commercial real estate market without the traditional barriers to entry."
   },
   {
     icon: <Gem className="w-10 h-10 text-primary" />,
-    name: "Commodities",
-    description: "Hedge against inflation and speculate on market movements with tokenized precious metals, energy, and agricultural products."
+    name: "Precious Metals & Commodities",
+    description: "Hedge against volatility and diversify your portfolio with digital ownership of gold, silver, and other essential commodities."
   },
   {
-    icon: <Bitcoin className="w-10 h-10 text-primary" />,
-    name: "Crypto Assets",
-    description: "Trade and provide liquidity for a wide range of cryptocurrencies in a secure and compliant environment."
+    icon: <Brush className="w-10 h-10 text-primary" />,
+    name: "Fine Art & Collectibles",
+    description: "Invest in shares of masterpieces and rare collectibles. A new asset class for the modern, culturally-attuned investor."
   }
 ];
 
@@ -33,9 +33,9 @@ export default function CollectionsSection() {
   return (
     <section id="collections" className="bg-secondary">
       <div className="section-container">
-        <h2 className="section-title">A Universe of Assets</h2>
+        <h2 className="section-title">Explore a Curated Universe of Assets</h2>
         <p className="section-subtitle">
-          Explore a diverse range of real-world and digital assets, all tokenized and tradable within the SwarmVerse ecosystem. Build a truly diversified portfolio on the blockchain.
+          From the stability of government bonds to the cultural cachet of fine art, SwarmVerse offers an expanding range of tokenized assets. Build a resilient and diversified portfolio that reflects your unique financial goals.
         </p>
         <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {assetCollections.map((collection) => (

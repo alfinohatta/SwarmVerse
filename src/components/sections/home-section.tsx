@@ -9,20 +9,20 @@ export default function HomeSection() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="text-center lg:text-left">
             <h1 className="text-4xl font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline">
-              Tokenize. Trade. Invest.
-              <span className="block text-primary">The Future of Finance.</span>
+              The New Ownership Economy.
+              <span className="block text-primary">On-Chain Assets, Real-World Value.</span>
             </h1>
             <p className="mt-6 max-w-xl mx-auto lg:mx-0 text-lg text-muted-foreground md:text-xl">
-              Welcome to SwarmVerse. Bring real-world assets on-chain and unlock a new era of financial freedom with our compliant, secure, and unified DeFi environment.
+              SwarmVerse is pioneering the future of finance by bridging the gap between traditional assets and the boundless potential of decentralized technology. Invest in what you know, with the transparency and efficiency you deserve.
             </p>
             <div className="mt-8 flex justify-center lg:justify-start gap-4">
               <Button size="lg" asChild>
-                <a href="#services">
-                  Explore Services <ArrowRight className="ml-2 h-5 w-5" />
+                <a href="#collections">
+                  Browse Asset Collections <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href="#contact">Contact Us</a>
+                <a href="#contact">Speak to an Expert</a>
               </Button>
             </div>
           </div>

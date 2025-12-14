@@ -4,45 +4,45 @@ import { Check } from "lucide-react";
 
 const pricingTiers = [
   {
-    name: "Explorer",
+    name: "Pioneer",
     price: "Free",
-    description: "For individuals starting their journey into tokenized assets.",
+    description: "Ideal for individuals exploring the world of on-chain assets for the first time.",
     features: [
-      "Access to public asset pools",
-      "Decentralized trading",
-      "Community support",
-      "Up to $10,000 AUM"
+      "Access to all public asset markets",
+      "Decentralized trading & swaps",
+      "Standard portfolio analytics",
+      "Community forum support"
     ],
-    cta: "Start Exploring",
+    cta: "Start Your Journey",
     isFeatured: false,
   },
   {
-    name: "Investor",
+    name: "Voyager",
     price: "$49",
     pricePeriod: "/month",
-    description: "For active investors seeking advanced tools and more opportunities.",
+    description: "For active investors who need advanced tools and exclusive access.",
     features: [
-      "All Explorer features",
-      "Access to exclusive asset offerings",
-      "AI portfolio analysis",
-      "Priority support",
-      "Up to $100,000 AUM",
+      "All Pioneer features",
+      "Access to exclusive pre-IPO assets",
+      "Advanced risk analysis tools",
+      "Priority email & chat support",
+      "Up to $250,000 AUM",
     ],
-    cta: "Become an Investor",
+    cta: "Upgrade to Voyager",
     isFeatured: true,
   },
   {
     name: "Institutional",
     price: "Custom",
-    description: "For businesses and financial institutions requiring bespoke solutions.",
+    description: "Bespoke solutions for funds, family offices, and financial institutions.",
     features: [
-      "All Investor features",
-      "Custom tokenization services",
-      "Dedicated account manager",
-      "API access & integration",
-      "Unlimited AUM",
+      "All Voyager features",
+      "Custom asset tokenization services",
+      "Dedicated account management",
+      "Full API access & integration support",
+      "Segregated custody solutions",
     ],
-    cta: "Contact Sales",
+    cta: "Contact Institutional Sales",
     isFeatured: false,
   },
 ];
@@ -51,9 +51,9 @@ export default function PricingSection() {
   return (
     <section id="pricing" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Pricing Plans</h2>
+        <h2 className="section-title">Flexible Plans for Every Investor</h2>
         <p className="section-subtitle">
-          Choose a plan that fits your investment strategy. All plans are transparent, flexible, and designed for growth.
+          Find the perfect fit for your financial ambitions. Our pricing is transparent and designed to scale with you, from your first on-chain investment to managing a diverse institutional portfolio.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3 items-start">
           {pricingTiers.map((tier) => (

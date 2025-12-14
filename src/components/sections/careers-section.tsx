@@ -4,24 +4,24 @@ import { MapPin, ArrowRight } from "lucide-react";
 
 const jobOpenings = [
   {
-    title: "Senior Blockchain Engineer",
+    title: "Senior Protocol Engineer (Rust)",
     location: "Remote",
-    description: "Architect and build the core components of our next-generation decentralized asset platform. Deep expertise in Solidity and EVM is required.",
+    description: "Architect and build the core infrastructure of our next-generation asset protocol. Deep expertise in Rust and distributed systems is a must.",
   },
   {
-    title: "Product Manager - Tokenization",
+    title: "DeFi Product Strategist",
     location: "Global",
-    description: "Define the roadmap and strategy for our real-world asset tokenization engine. Bridge the gap between traditional finance and DeFi.",
+    description: "Drive the vision and roadmap for our suite of on-chain financial products. You will live at the intersection of traditional finance and decentralized innovation.",
   },
   {
-    title: "UX/UI Designer",
+    title: "Lead Frontend Engineer (React/Next.js)",
     location: "Remote",
-    description: "Design intuitive and beautiful interfaces for our web and mobile platforms. Create a world-class user experience for investing in tokenized assets.",
+    description: "Own the user experience of our platform. You'll lead a team to build beautiful, intuitive, and performant interfaces for a global user base.",
   },
   {
-    title: "Head of Compliance",
+    title: "International Compliance Officer",
     location: "Zurich, Switzerland",
-    description: "Lead our global compliance strategy, ensuring our platform adheres to regulatory requirements across multiple jurisdictions.",
+    description: "Navigate the complex global regulatory landscape. Ensure our platform remains compliant across all operating jurisdictions as we expand.",
   },
 ];
 
@@ -29,9 +29,9 @@ export default function CareersSection() {
   return (
     <section id="careers" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Join Our Mission</h2>
+        <h2 className="section-title">Build the Future of Finance With Us</h2>
         <p className="section-subtitle">
-          We are a team of innovators, builders, and visionaries passionate about revolutionizing the financial world. If you're excited about the future of DeFi and tokenization, we want to hear from you.
+          We are a distributed team of engineers, financial experts, and product visionaries united by a mission to create a more open financial system. If you are driven by complex challenges and thrive in a fast-paced environment, explore our open roles.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           {jobOpenings.map((job) => (
@@ -48,14 +48,14 @@ export default function CareersSection() {
               </CardContent>
               <CardFooter>
                 <Button variant="outline">
-                  Apply Now <ArrowRight className="ml-2 h-4 w-4" />
+                  View Details <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </CardFooter>
             </Card>
           ))}
         </div>
         <div className="mt-12 text-center">
-            <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">View All Openings</Button>
+            <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">See All Open Positions</Button>
         </div>
       </div>
     </section>

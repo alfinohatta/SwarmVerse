@@ -5,27 +5,27 @@ export default function AboutSection() {
   const features = [
     {
       icon: <Globe className="h-8 w-8 text-primary" />,
-      title: 'Democratizing Finance',
-      description: 'We are breaking down barriers to entry, making institutional-grade assets and complex financial products accessible to everyone, everywhere.',
+      title: 'Universal Market Access',
+      description: 'We are dismantling traditional financial barriers, opening up global access to previously illiquid or exclusive asset classes for everyone, everywhere.',
     },
     {
       icon: <Zap className="h-8 w-8 text-primary" />,
-      title: 'Power of Blockchain',
-      description: 'Leveraging a compliant blockchain platform, we bring real-world assets on-chain, enabling seamless tokenization, trading, and investment in a unified DeFi environment.',
+      title: 'Blockchain Efficiency',
+      description: 'By leveraging a high-throughput, compliant blockchain, we enable instant settlement, automated processes, and reduced overhead for all asset transactions.',
     },
     {
       icon: <ShieldCheck className="h-8 w-8 text-primary" />,
-      title: 'Institutional Grade, For All',
-      description: 'SwarmVerse combines institutional-grade compliance and custody with the unparalleled transparency and accessibility of on-chain operations for a secure experience.',
+      title: 'Uncompromising Security',
+      description: 'SwarmVerse integrates institutional-grade compliance and multi-layered security protocols, ensuring your assets are protected within a regulated and transparent ecosystem.',
     },
   ];
 
   return (
     <section id="about" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">The Future of Asset Ownership</h2>
+        <h2 className="section-title">Redefining Asset Ownership</h2>
         <p className="section-subtitle">
-          SwarmVerse is a revolutionary platform built on Swarm, a compliant blockchain that brings real-world assets on-chain. Our mission is to build a transparent, accessible, and efficient financial ecosystem for a new generation of investors.
+          SwarmVerse is built on the core belief that asset ownership should be transparent, liquid, and accessible to all. Our platform leverages the power of the Swarm compliant blockchain to transform real-world assets into programmable, tradable digital tokens. We are creating a more equitable and efficient financial future.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-3">
           {features.map((feature) => (
