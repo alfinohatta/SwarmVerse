@@ -4,46 +4,46 @@ import { Check } from "lucide-react";
 
 const pricingTiers = [
   {
-    name: "Retail Investor",
+    name: "Explorer",
     price: "0.25%",
     pricePeriod: "/ transaction",
-    description: "For individuals building a modern portfolio of digital assets with unparalleled access.",
+    description: "For individuals entering the 3D asset economy and building a portfolio of digital twins.",
     features: [
-      "Access to all public asset markets",
-      "Self-custody wallet integration",
-      "Advanced portfolio tracking & analytics",
+      "Access to all public 3D asset markets",
+      "Self-custody wallet for digital objects",
+      "Advanced 3D portfolio visualizer",
       "Community forum & knowledge base"
     ],
-    cta: "Start Investing Now",
+    cta: "Start Exploring",
     isFeatured: false,
   },
   {
-    name: "Qualified Investor",
+    name: "Architect",
     price: "$99",
     pricePeriod: "/month",
-    description: "For sophisticated traders and family offices requiring institutional-grade tools.",
+    description: "For professional traders and funds requiring institutional-grade rendering and API tools.",
     features: [
-      "All Retail Investor features",
-      "Access to primary issuance offerings",
-      "Full API access for programmatic trading",
-      "Dedicated relationship manager",
+      "All Explorer features",
+      "Access to primary issuance rendering pipeline",
+      "Full API access for programmatic interaction",
+      "Dedicated build-support manager",
       "24/7 priority technical support",
     ],
-    cta: "Begin Application",
+    cta: "Become an Architect",
     isFeatured: true,
   },
   {
-    name: "Issuance Partner",
+    name: "World Builder",
     price: "Bespoke",
-    description: "For asset owners, funds, and institutions seeking to tokenize and distribute assets.",
+    description: "For asset owners and institutions seeking to construct and distribute entire 3D asset ecosystems.",
     features: [
-      "All Qualified Investor features",
-      "Custom asset tokenization engine",
-      "White-glove legal & structuring support",
+      "All Architect features",
+      "Custom 3D asset rendering engine",
+      "White-glove legal & physics structuring",
       "Global distribution network access",
-      "Dedicated engineering & support teams",
+      "Dedicated world-building & support teams",
     ],
-    cta: "Contact Partnership Team",
+    cta: "Contact Us",
     isFeatured: false,
   },
 ];
@@ -52,13 +52,13 @@ export default function PricingSection() {
   return (
     <section id="pricing" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Transparent Pricing for a New Financial Era</h2>
+        <h2 className="section-title">Pricing for a New Reality</h2>
         <p className="section-subtitle">
-          Our model is built on transparency and alignment. We provide clear, straightforward pricing structures that scale with your needs, from individual investors to the largest global institutions.
+          Our model is designed for clarity and depth. We provide transparent pricing structures that scale with your immersion, from individual collectors to the architects of new digital economies.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3 items-start">
           {pricingTiers.map((tier) => (
-            <Card key={tier.name} className={tier.isFeatured ? "border-primary shadow-2xl shadow-primary/20" : ""}>
+            <Card key={tier.name} className={tier.isFeatured ? "border-primary shadow-2xl shadow-primary/20 transition-all duration-300 hover:-translate-y-2" : "transition-all duration-300 hover:shadow-xl hover:-translate-y-2"}>
               <CardHeader className="text-center">
                 <CardTitle className="font-headline">{tier.name}</CardTitle>
                 <div className="mt-4">

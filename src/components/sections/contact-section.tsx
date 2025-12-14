@@ -10,11 +10,11 @@ export default function ContactSection() {
     <section id="contact" className="bg-secondary">
       <div className="section-container">
         <div className="max-w-2xl mx-auto">
-          <Card>
+          <Card className="transition-all duration-300 hover:shadow-2xl">
             <CardHeader className="text-center">
-              <CardTitle className="section-title !text-3xl">Engage With Us</CardTitle>
+              <CardTitle className="section-title !text-3xl">Enter the Dialogue</CardTitle>
               <CardDescription className="section-subtitle !text-base !mt-2">
-                Our teams are ready to assist. Whether you are an institution exploring asset tokenization or a journalist covering the future of finance, please direct your inquiry below.
+                Our team is ready to connect. Whether you are an institution looking to render assets in 3D or a journalist covering the spatial web, please direct your inquiry below.
               </CardDescription>
             </CardHeader>
             <CardContent>
@@ -22,22 +22,22 @@ export default function ContactSection() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <Label htmlFor="name">Full Name</Label>
-                    <Input id="name" placeholder="e.g. Satoshi Nakamoto" />
+                    <Input id="name" placeholder="e.g. Neal Stephenson" />
                   </div>
                   <div className="space-y-2">
                     <Label htmlFor="email">Work Email</Label>
-                    <Input id="email" type="email" placeholder="e.g. satoshi@gmx.com" />
+                    <Input id="email" type="email" placeholder="e.g. neal@metaverse.io" />
                   </div>
                 </div>
                 <div className="space-y-2">
                     <Label htmlFor="inquiry-type">Inquiry Topic</Label>
                      <Select>
                         <SelectTrigger id="inquiry-type">
-                            <SelectValue placeholder="Select the most relevant topic..." />
+                            <SelectValue placeholder="Select a topic..." />
                         </SelectTrigger>
                         <SelectContent>
                             <SelectItem value="institutional-services">Institutional Onboarding</SelectItem>
-                            <SelectItem value="asset-issuance">Asset Issuance & Tokenization</SelectItem>
+                            <SelectItem value="asset-issuance">3D Asset Rendering & Issuance</SelectItem>
                             <SelectItem value="platform-partnerships">Ecosystem & Protocol Partnerships</SelectItem>
                             <SelectItem value="press-media">Press & Media Inquiries</SelectItem>
                             <SelectItem value="general-question">Other</SelectItem>
@@ -46,9 +46,9 @@ export default function ContactSection() {
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="message">Your Message</Label>
-                  <Textarea id="message" placeholder="Please provide specific details regarding your inquiry..." rows={5} />
+                  <Textarea id="message" placeholder="Please provide specific details..." rows={5} />
                 </div>
-                <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Submit Securely</Button>
+                <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Submit Inquiry</Button>
               </form>
             </CardContent>
           </Card>

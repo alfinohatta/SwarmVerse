@@ -9,20 +9,20 @@ export default function HomeSection() {
         <div className="grid lg:grid-cols-1 gap-12 items-center">
           <div className="text-center">
             <h1 className="text-4xl font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline">
-              Unlocking Global Asset Liquidity.
-              <span className="block text-primary">On-Chain. Compliant. Instant.</span>
+              Enter the Digital Twin Economy.
+              <span className="block text-primary">Hyper-Realistic. Verifiable. Liquid.</span>
             </h1>
             <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
-              SwarmVerse is pioneering the future of finance by tokenizing real-world assets. Our institutional-grade infrastructure provides the foundation for a new, democratized financial system where value flows freely, transparently, and efficiently.
+              SwarmVerse constructs the high-fidelity 3D layer for global finance. We transform real-world assets into dimensionally-accurate, interactive digital twins on-chain, creating a new, immersive market reality.
             </p>
             <div className="mt-8 flex justify-center gap-4">
               <Button size="lg" asChild>
                 <a href="#collections">
-                  Explore Tokenized Assets <ArrowRight className="ml-2 h-5 w-5" />
+                  Explore 3D Asset Collections <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href="#contact">For Institutions</a>
+                <a href="#contact">Build with Us</a>
               </Button>
             </div>
           </div>

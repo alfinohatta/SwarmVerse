@@ -7,28 +7,28 @@ import {
 
 const faqs = [
   {
-    question: "What is a 'tokenized security'?",
-    answer: "It is the digital representation of ownership in a real-world, regulated financial asset, like equity or debt. This digital token exists on a blockchain, enabling it to be traded, settled, and custodied with unprecedented efficiency and transparency.",
+    question: "What is a '3D digital twin' asset?",
+    answer: "It's a high-fidelity, dimensionally accurate 3D model of a real-world asset, cryptographically linked to its real-world counterpart. This digital object exists on a blockchain, enabling interactions and transactions with the realism of the physical world.",
   },
   {
-    question: "How is asset authenticity and backing guaranteed?",
-    answer: "Each tokenized asset is legally tied to its real-world counterpart through a bankruptcy-remote Special Purpose Vehicle (SPV). We conduct exhaustive due diligence and provide an on-chain 'proof-of-reserve' for full transparency and verification.",
+    question: "How is the realism and authenticity of the 3D model guaranteed?",
+    answer: "Each asset undergoes a rigorous process of 3D scanning and photogrammetry, tied legally to the physical object. We provide an on-chain 'proof-of-reality' with verifiable metadata about the scanning and rendering process.",
   },
   {
-    question: "Is SwarmVerse a regulated entity?",
-    answer: "Absolutely. We operate under the oversight of relevant financial authorities and hold the necessary licenses for securities operations. Our platform has a 'compliance-first' design, embedding regulatory requirements directly into the token's smart contract.",
+    question: "Is this a regulated virtual world?",
+    answer: "Yes. We operate under full regulatory compliance. The rules of engagement are not just legal agreements but are programmed into the physics and interactive properties of the 3D assets themselves, ensuring 'compliance by design'.",
   },
   {
-    question: "What are the core advantages of tokenization vs. traditional finance?",
-    answer: "The primary benefits are: profound liquidity for traditionally illiquid assets, the ability for fractional ownership, significantly lower transaction costs by removing intermediaries, and complete transparency via an immutable blockchain ledger.",
+    question: "What are the advantages of a 3D realistic approach?",
+    answer: "It offers profound intuition and clarity. You can visually inspect, interact with, and compose assets in a spatial environment. This reduces cognitive load and unlocks new forms of analysis and value creation that are impossible in 2D.",
   },
   {
-    question: "How do you ensure sufficient liquidity for trading?",
-    answer: "Our exchange aggregates liquidity from multiple sources, including our own automated market maker (AMM) pools and a network of institutional liquidity providers. This hybrid model ensures deep liquidity and minimal price slippage.",
+    question: "How do you ensure performance with so much 3D data?",
+    answer: "Our platform uses a proprietary streaming and rendering engine. We stream only the necessary geometric data, enabling real-time interaction with complex 3D assets on any device without sacrificing fidelity.",
   },
   {
-    question: "Can I use my own wallet to hold these assets?",
-    answer: "Yes. Our tokens are compliant with open standards (e.g., ERC-3643), allowing you to self-custody your assets in any compatible digital wallet. This empowers you with true ownership and control over your investments.",
+    question: "Can I use my own 3D software or metaverse platform?",
+    answer: "Yes. Our assets are built on open standards (e.g., glTF, USDZ). You can export and use your assets in compatible 3D environments and wallets, giving you true, interoperable ownership of your digital objects.",
   }
 ];
 
@@ -36,9 +36,9 @@ export default function FaqSection() {
   return (
     <section id="faq" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Essential Insights on Digital Assets</h2>
+        <h2 className="section-title">Navigating the New Dimension</h2>
         <p className="section-subtitle">
-          Understanding the tokenized asset landscape is key. We've addressed the most critical questions to provide clarity on the technology, regulation, and benefits of our on-chain financial ecosystem.
+          Understanding the 3D asset landscape is key. We've addressed the most critical questions to provide clarity on the technology, regulation, and benefits of our hyper-realistic financial ecosystem.
         </p>
         <div className="mt-12 max-w-3xl mx-auto">
           <Accordion type="single" collapsible className="w-full">
