@@ -38,7 +38,7 @@ const PartnerLane = ({
   const extendedLogos = [...logos, ...logos];
 
   return (
-    <div className="partner-track" style={{ animationDuration: duration }}>
+    <div className="partner-track" style={{ animation: `${animationName} ${duration} linear infinite`}}>
       {extendedLogos.map((logo, index) => (
         <div key={index} className="flex-shrink-0 mx-8 w-36 h-12 text-muted-foreground transition-colors duration-300 hover:text-foreground">
           <logo.component className="w-full h-full" />
