@@ -4,6 +4,7 @@ import HomeSection from '@/components/sections/home-section';
 import AboutSection from '@/components/sections/about-section';
 import ServicesSection from '@/components/sections/services-section';
 import CollectionsSection from '@/components/sections/collections-section';
+import PartnersSection from '@/components/sections/partners-section';
 import PricingSection from '@/components/sections/pricing-section';
 import FaqSection from '@/components/sections/faq-section';
 import CareersSection from '@/components/sections/careers-section';
@@ -18,6 +19,7 @@ export default function Home() {
         <AboutSection />
         <ServicesSection />
         <CollectionsSection />
+        <PartnersSection />
         <PricingSection />
         <FaqSection />
         <CareersSection />
