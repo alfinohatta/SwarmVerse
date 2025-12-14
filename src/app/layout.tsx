@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
   title: 'SwarmVerse',
-  description: 'Tokenize, trade, and invest in real-world assets on the blockchain.',
+  description: 'The New Ownership Economy. On-Chain Assets, Real-World Value.',
 };
 
 export default function RootLayout({

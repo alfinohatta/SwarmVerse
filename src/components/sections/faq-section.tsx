@@ -7,28 +7,28 @@ import {
 
 const faqs = [
   {
-    question: "What is SwarmVerse and what makes it different?",
-    answer: "SwarmVerse is a platform that tokenizes real-world assets, making them tradable on a blockchain. Our key differentiator is our use of the Swarm compliant blockchain, which bakes in regulatory adherence like KYC/AML, allowing us to legally and safely handle tokenized securities.",
+    question: "What is asset tokenization?",
+    answer: "Asset tokenization is the process of converting rights to a physical or traditional financial asset into a digital token on a blockchain. This makes the asset easier to trade, divide, and manage.",
   },
   {
-    question: "How do I know the tokenized assets are real?",
-    answer: "Every tokenized asset on SwarmVerse is backed 1:1 by its real-world counterpart. These assets are held in secure, audited, and regulated third-party custody. We provide on-chain proof-of-reserves for full transparency.",
+    question: "How does SwarmVerse ensure asset authenticity?",
+    answer: "Every asset tokenized on our platform undergoes a rigorous verification process. We partner with regulated custodians who hold the physical assets, and we provide transparent on-chain proof-of-reserves for complete auditability.",
   },
   {
-    question: "Is this platform only for crypto experts?",
-    answer: "Not at all. While we leverage sophisticated blockchain technology, our user interface is designed to be intuitive for both traditional investors and crypto natives. Our goal is to make on-chain finance accessible to everyone.",
+    question: "Is SwarmVerse suitable for beginner investors?",
+    answer: "Absolutely. We've designed our platform to be user-friendly for all experience levels. While the underlying technology is complex, the user experience is simple and intuitive, making on-chain finance approachable for everyone.",
   },
   {
-    question: "What kind of fees can I expect?",
-    answer: "We believe in transparent and fair pricing. Our fee structure typically includes a small fee for the tokenization process, standard trading fees on our decentralized exchange, and network gas fees for transactions. A detailed fee schedule is always available in our public documentation.",
+    question: "What are the fees for using the platform?",
+    answer: "We are committed to transparent pricing. Fees typically consist of a one-time tokenization fee, low trading fees on our exchange, and standard blockchain network fees. A comprehensive fee schedule is always available.",
   },
   {
-    question: "Which jurisdictions do you operate in?",
-    answer: "Our compliance-first approach allows us to operate in a growing number of jurisdictions. Specific asset availability may vary by location based on local regulations. Please check our platform for details relevant to your region.",
+    question: "What legal and regulatory measures are in place?",
+    answer: "Compliance is at the core of our operations. We utilize a compliant blockchain with built-in KYC/AML features, allowing us to operate in multiple jurisdictions and ensure all activities meet regulatory standards.",
   },
   {
-    question: "How does SwarmVerse handle asset liquidity?",
-    answer: "Liquidity is facilitated through our decentralized exchange and multi-asset liquidity pools. Users are incentivized to contribute assets to these pools, which deepens liquidity and allows for efficient price discovery and low-slippage trades.",
+    question: "How is liquidity managed for these assets?",
+    answer: "Liquidity is generated through our automated market maker (AMM) based decentralized exchange and various liquidity pools. We incentivize users to contribute to these pools, ensuring deep liquidity and minimal slippage for trades.",
   }
 ];
 
@@ -36,9 +36,9 @@ export default function FaqSection() {
   return (
     <section id="faq" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Your Questions, Answered</h2>
+        <h2 className="section-title">Frequently Asked Questions</h2>
         <p className="section-subtitle">
-          Navigating the world of on-chain assets can bring up questions. We've compiled answers to some of the most common inquiries. If you don't see your question here, please reach out.
+          Here are answers to some common questions about on-chain assets and our platform. If you have other questions, please feel free to contact our support team.
         </p>
         <div className="mt-12 max-w-3xl mx-auto">
           <Accordion type="single" collapsible className="w-full">

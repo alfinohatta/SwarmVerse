@@ -5,27 +5,27 @@ export default function AboutSection() {
   const features = [
     {
       icon: <Globe className="h-8 w-8 text-primary" />,
-      title: 'Universal Market Access',
-      description: 'We are dismantling traditional financial barriers, opening up global access to previously illiquid or exclusive asset classes for everyone, everywhere.',
+      title: 'Global Accessibility',
+      description: 'We are committed to breaking down geographical and financial barriers, making high-value assets available to a global audience for the first time.',
     },
     {
       icon: <Zap className="h-8 w-8 text-primary" />,
-      title: 'Blockchain Efficiency',
-      description: 'By leveraging a high-throughput, compliant blockchain, we enable instant settlement, automated processes, and reduced overhead for all asset transactions.',
+      title: 'Unmatched Speed & Efficiency',
+      description: 'Our platform leverages a state-of-the-art compliant blockchain to provide instantaneous trade settlement and drastically reduce transactional overhead.',
     },
     {
       icon: <ShieldCheck className="h-8 w-8 text-primary" />,
-      title: 'Uncompromising Security',
-      description: 'SwarmVerse integrates institutional-grade compliance and multi-layered security protocols, ensuring your assets are protected within a regulated and transparent ecosystem.',
+      title: 'Fortress-Level Security',
+      description: 'With a foundation of institutional-grade security and regulatory compliance, SwarmVerse offers a secure and transparent environment for your investments.',
     },
   ];
 
   return (
     <section id="about" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Redefining Asset Ownership</h2>
+        <h2 className="section-title">The Future of Asset Tokenization</h2>
         <p className="section-subtitle">
-          SwarmVerse is built on the core belief that asset ownership should be transparent, liquid, and accessible to all. Our platform leverages the power of the Swarm compliant blockchain to transform real-world assets into programmable, tradable digital tokens. We are creating a more equitable and efficient financial future.
+          At SwarmVerse, we envision a future where all assets are liquid and accessible. Our mission is to harness blockchain technology to create a more inclusive and efficient global market. We are turning illiquid, real-world assets into programmable, tradable digital tokens, building a financial system for tomorrow.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-3">
           {features.map((feature) => (
