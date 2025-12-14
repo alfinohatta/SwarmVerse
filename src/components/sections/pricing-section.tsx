@@ -4,45 +4,45 @@ import { Check } from "lucide-react";
 
 const pricingTiers = [
   {
-    name: "Explorer",
+    name: "Individual",
     price: "Free",
-    description: "Perfect for newcomers eager to explore the on-chain asset landscape.",
+    description: "For individual investors looking to build a diversified portfolio of on-chain assets.",
     features: [
-      "Access to public asset marketplaces",
-      "Core portfolio analytics tools",
-      "Decentralized trading features",
-      "Support via community channels"
+      "Access to all public asset marketplaces",
+      "Advanced portfolio analytics",
+      "Decentralized, peer-to-peer trading",
+      "Community and knowledge base support"
     ],
-    cta: "Begin Exploring",
+    cta: "Start Investing",
     isFeatured: false,
   },
   {
     name: "Professional",
-    price: "$99",
+    price: "$499",
     pricePeriod: "/month",
-    description: "For serious investors requiring advanced capabilities and premium access.",
+    description: "For active traders and funds requiring institutional-grade tools and access.",
     features: [
-      "All Explorer features",
-      "Entry to exclusive pre-IPO asset sales",
-      "Advanced quantitative risk models",
-      "Dedicated 24/7 priority support",
-      "Up to $1M Assets Under Management",
+      "All Individual features",
+      "Access to exclusive primary offerings",
+      "Advanced API for automated trading",
+      "Dedicated relationship manager",
+      "Priority 24/7 technical support",
     ],
-    cta: "Go Professional",
+    cta: "Upgrade to Professional",
     isFeatured: true,
   },
   {
     name: "Enterprise",
     price: "Custom",
-    description: "Custom-built solutions for financial institutions, funds, and corporations.",
+    description: "Bespoke solutions for asset issuers, financial institutions, and exchanges.",
     features: [
       "All Professional features",
-      "White-glove asset tokenization service",
-      "Designated institutional account manager",
-      "Full API access and custom integrations",
-      "Bespoke custody and treasury solutions",
+      "End-to-end asset tokenization engine",
+      "White-label platform solutions",
+      "Custom legal & compliance frameworks",
+      "Dedicated engineering & support teams",
     ],
-    cta: "Contact Sales",
+    cta: "Contact Enterprise Sales",
     isFeatured: false,
   },
 ];
@@ -51,9 +51,9 @@ export default function PricingSection() {
   return (
     <section id="pricing" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Transparent Plans for Every Ambition</h2>
+        <h2 className="section-title">Pricing for Every Class of Investor</h2>
         <p className="section-subtitle">
-          Choose a plan that scales with your needs. From your first tokenized purchase to managing a vast institutional portfolio, our pricing is straightforward and designed for growth.
+          From individual investors to global financial institutions, we offer a plan that provides the tools you need to succeed in the on-chain economy. Our pricing is transparent and built for scale.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3 items-start">
           {pricingTiers.map((tier) => (

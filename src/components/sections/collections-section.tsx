@@ -1,31 +1,31 @@
-import { Building, LandPlot, Gem, Bitcoin, FileText, Brush } from 'lucide-react';
+import { Building, LandPlot, Gem, FileText, Brush } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const assetCollections = [
   {
     icon: <Building className="w-10 h-10 text-primary" />,
-    name: "Global Blue-Chip Stocks",
-    description: "Diversify your portfolio by investing in fractional shares of the world's most renowned and stable companies."
+    name: "Global Equities",
+    description: "Gain fractional ownership in the world's leading publicly traded companies across all major indices and sectors."
   },
   {
     icon: <FileText className="w-10 h-10 text-primary" />,
-    name: "Sovereign & Corporate Bonds",
-    description: "Secure consistent, fixed-income returns through our curated selection of highly-rated government and corporate debt."
+    name: "Fixed Income Instruments",
+    description: "Access a diverse range of government and high-grade corporate bonds for stable, predictable returns."
   },
   {
     icon: <LandPlot className="w-10 h-10 text-primary" />,
-    name: "Trophy Real Estate Properties",
-    description: "Own a share of iconic commercial and residential properties in major global cities, without the hassle of property management."
+    name: "Commercial Real Estate",
+    description: "Invest in shares of premier, income-generating commercial properties in prime global locations."
   },
   {
     icon: <Gem className="w-10 h-10 text-primary" />,
-    name: "Strategic & Precious Metals",
-    description: "Invest in digital ownership of gold, silver, and other essential commodities to hedge against inflation and market volatility."
+    name: "Precious Metals & Commodities",
+    description: "Hedge against inflation and market volatility with digital ownership of gold, silver, and other essential resources."
   },
   {
     icon: <Brush className="w-10 h-10 text-primary" />,
-    name: "Contemporary & Fine Art",
-    description: "Gain exposure to the art market by investing in fractionalized ownership of verified masterpieces from world-famous artists."
+    name: "Blue-Chip & Contemporary Art",
+    description: "Diversify into the art market through fractionalized ownership of authenticated, investment-grade masterpieces."
   }
 ];
 
@@ -33,9 +33,9 @@ export default function CollectionsSection() {
   return (
     <section id="collections" className="bg-secondary">
       <div className="section-container">
-        <h2 className="section-title">A Diverse Universe of Tokenized Assets</h2>
+        <h2 className="section-title">An Unparalleled Spectrum of Tokenized Assets</h2>
         <p className="section-subtitle">
-          SwarmVerse offers an ever-expanding selection of asset classes. Build a diversified, resilient portfolio that aligns with your financial strategy, from stable bonds to high-growth art.
+          SwarmVerse provides access to a curated and expanding universe of institutional-grade asset classes. Construct a truly diversified global portfolio that matches your unique investment philosophy.
         </p>
         <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {assetCollections.map((collection) => (

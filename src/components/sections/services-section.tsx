@@ -1,26 +1,26 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Layers, CandlestickChart, Users, ArrowRightLeft } from 'lucide-react';
+import { Layers, ArrowRightLeft, Users, CandlestickChart } from 'lucide-react';
 
 const services = [
   {
     icon: <Layers className="w-8 h-8 text-primary" />,
-    title: "On-Chain Asset Tokenization",
-    description: "Convert ownership of real-world assets like real estate, art, and private equity into secure, compliant, and transferable digital tokens.",
+    title: "Asset Tokenization Suite",
+    description: "Our end-to-end service for converting illiquid assets into compliant, tradable digital securities on a high-performance blockchain.",
   },
   {
     icon: <ArrowRightLeft className="w-8 h-8 text-primary" />,
-    title: "Global Peer-to-Peer Exchange",
-    description: "Trade a wide variety of tokenized assets directly with other users around the clock on our transparent and efficient decentralized exchange.",
+    title: "Global Order Book Exchange",
+    description: "Trade tokenized assets 24/7 on our decentralized exchange, featuring a transparent on-chain order book for fair price discovery.",
   },
   {
     icon: <Users className="w-8 h-8 text-primary" />,
-    title: "Decentralized Liquidity Pools",
-    description: "Earn passive income by providing liquidity to our asset pools. Benefit from trading fees and other rewards in a secure, smart-contract-driven ecosystem.",
+    title: "Yield-Generating Liquidity Pools",
+    description: "Provide liquidity to asset pools and earn a share of trading fees. A secure, passive income stream powered by smart contracts.",
   },
   {
     icon: <CandlestickChart className="w-8 h-8 text-primary" />,
-    title: "Advanced Market Analytics",
-    description: "Make informed decisions with our suite of professional-grade tools, including portfolio tracking, risk analysis, and real-time market data.",
+    title: "Institutional-Grade Analytics",
+    description: "Leverage our powerful suite of data tools for portfolio management, risk assessment, and real-time market intelligence.",
   }
 ];
 
@@ -28,9 +28,9 @@ export default function ServicesSection() {
   return (
     <section id="services" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">A Comprehensive Suite of Financial Services</h2>
+        <h2 className="section-title">An Integrated Ecosystem for On-Chain Finance</h2>
         <p className="section-subtitle">
-          SwarmVerse provides a fully integrated ecosystem of tools for the modern digital economy. We offer everything needed for individuals and institutions to engage with tokenized assets.
+          SwarmVerse delivers a complete set of institutional-grade tools and services, empowering individuals and organizations to confidently participate in the digital asset economy.
         </p>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {services.map((service) => (

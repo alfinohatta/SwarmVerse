@@ -7,28 +7,28 @@ import {
 
 const faqs = [
   {
-    question: "What is asset tokenization?",
-    answer: "Asset tokenization is the process of converting rights to a physical or traditional financial asset into a digital token on a blockchain. This makes the asset easier to trade, divide, and manage.",
+    question: "What exactly is 'asset tokenization'?",
+    answer: "It's the process of converting a real-world asset, such as a building or a piece of art, into a digital token that lives on a blockchain. This token represents legal ownership and can be traded globally, 24/7, with near-instant settlement.",
   },
   {
-    question: "How does SwarmVerse ensure asset authenticity?",
-    answer: "Every asset tokenized on our platform undergoes a rigorous verification process. We partner with regulated custodians who hold the physical assets, and we provide transparent on-chain proof-of-reserves for complete auditability.",
+    question: "How does SwarmVerse verify the underlying assets?",
+    answer: "Every asset undergoes a rigorous due diligence process by our team and third-party experts. Legal ownership is then transferred to a secure, audited, and bankruptcy-remote trust, ensuring the token is always fully backed by the real-world asset.",
   },
   {
-    question: "Is SwarmVerse suitable for beginner investors?",
-    answer: "Absolutely. We've designed our platform to be user-friendly for all experience levels. While the underlying technology is complex, the user experience is simple and intuitive, making on-chain finance approachable for everyone.",
+    question: "Is this platform regulated?",
+    answer: "Yes. Compliance is foundational to our operations. We operate within established legal frameworks for securities and financial instruments, working with regulators to ensure our platform meets all necessary requirements for investor protection.",
   },
   {
-    question: "What are the fees for using the platform?",
-    answer: "We are committed to transparent pricing. Fees typically consist of a one-time tokenization fee, low trading fees on our exchange, and standard blockchain network fees. A comprehensive fee schedule is always available.",
+    question: "What are the primary benefits of tokenized assets over traditional ones?",
+    answer: "Key benefits include enhanced liquidity (ability to trade assets that are traditionally illiquid), fractional ownership (investing with smaller amounts), lower transaction costs, and unprecedented transparency through the blockchain ledger.",
   },
   {
-    question: "What legal and regulatory measures are in place?",
-    answer: "Compliance is at the core of our operations. We utilize a compliant blockchain with built-in KYC/AML features, allowing us to operate in multiple jurisdictions and ensure all activities meet regulatory standards.",
+    question: "How do you ensure deep liquidity for trading?",
+    answer: "We utilize a hybrid model, combining our own automated market maker (AMM) with connections to institutional liquidity providers. This ensures tight spreads and efficient price discovery across all listed assets.",
   },
   {
-    question: "How is liquidity managed for these assets?",
-    answer: "Liquidity is generated through our automated market maker (AMM) based decentralized exchange and various liquidity pools. We incentivize users to contribute to these pools, ensuring deep liquidity and minimal slippage for trades.",
+    question: "Can I self-custody my tokenized assets?",
+    answer: "Absolutely. The tokens are standard digital assets that can be held in any compatible personal wallet. This gives you full control and sovereignty over your investments, a core principle of decentralized finance.",
   }
 ];
 
@@ -36,9 +36,9 @@ export default function FaqSection() {
   return (
     <section id="faq" className="bg-background">
       <div className="section-container">
-        <h2 className="section-title">Frequently Asked Questions</h2>
+        <h2 className="section-title">Key Questions, Answered</h2>
         <p className="section-subtitle">
-          Here are answers to some common questions about on-chain assets and our platform. If you have other questions, please feel free to contact our support team.
+          Navigating the world of on-chain finance can be complex. We've compiled answers to the most common questions to provide clarity and confidence as you explore our platform.
         </p>
         <div className="mt-12 max-w-3xl mx-auto">
           <Accordion type="single" collapsible className="w-full">
